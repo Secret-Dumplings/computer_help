@@ -1,0 +1,19 @@
+[project]
+name = "computer-help"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.3.4",
+    "opencv-python>=4.11.0.86",
+    "paddleocr>=3.3.1",
+    "pillow>=12.0.0",
+    "torch>=2.9.0",
+    "uiautomation>=2.0.29",
+    "ultralytics>=8.3.223",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple/"
+default = true
